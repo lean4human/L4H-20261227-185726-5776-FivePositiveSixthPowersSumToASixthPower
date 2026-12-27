@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-185726-5776-FivePositiveSixthPowersSumToASixthPower",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b3e5615c435486fd53bc1aaca9eec960c13d2116e7988803142c630e46f5fc53",
+      "source": {
+        "revision": "7e105c22e7fc0fc03d0c5233d0049c96af1b0532",
+        "path": "README.md",
+        "sha256": "6cf049aa6050ae953786c107cad6533a9a39449ae94d4ac14214b5409f37e534",
+        "authors": [
+          "Leonhard Euler"
+        ],
+        "locator": "Open Problem Garden 508, Problem, displayed equation and alternative of nonexistence",
+        "prior_credit": "Open Problem Garden attributes the general conjecture to Leonhard Euler. In the 2007 post maxal asks about five sixth powers. John Pearson found an identity with six summands. David Curran reports a search with five summands up to a finite bound on the right-hand base."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist positive integers $x_1,x_2,x_3,x_4,x_5,x_6$ such that $x_1^6+x_2^6+x_3^6+x_4^6+x_5^6=x_6^6$?",
+          "title": "Can five positive sixth powers sum to a sixth power?",
+          "value": "A positive answer would yield a counterexample at exponent six. A negative answer would rule out exactly the five-summand case."
+        },
+        "zh": {
+          "statement": "是否存在正整数 $x_1,x_2,x_3,x_4,x_5,x_6$，使得 $x_1^6+x_2^6+x_3^6+x_4^6+x_5^6=x_6^6$？",
+          "title": "五个正整数的六次幂之和能否也是六次幂？",
+          "value": "肯定答案会给出指数为六的反例。否定答案将排除恰好五个加数的情形。"
+        }
+      }
+    }
+  }
 }
