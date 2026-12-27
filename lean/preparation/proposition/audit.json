@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Repetition is permitted and the witnesses are unbounded above.",
+      "clause": "existence",
+      "conclusion": "A satisfying tuple means a positive answer to the displayed question.",
+      "definitions": "The finite function records the five bases in index order.",
+      "dependencies": "The Lean treatment uses propositions, finite functions and positive naturals.",
+      "hypotheses": "Only natural positivity is required of the bases and the target.",
+      "nonvacuity": "Five ones and target one make an admissible tuple that fails equality.",
+      "quantifiers": "An existential ranges jointly over the full ordered list and the target.",
+      "scope_and_credit": "The Garden Problem paragraph explicitly asks to find the integers or prove impossibility.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is excluded and one remains a possible input on either side.",
+      "clause": "positive",
+      "conclusion": "Casting to naturals preserves each numeric value in the equation.",
+      "definitions": "Positive naturals are naturals equipped with strict positivity.",
+      "dependencies": "The source uses positive integers, equivalent to positive naturals here.",
+      "hypotheses": "The restriction applies to every base including the target base.",
+      "nonvacuity": "The constant function one and target one demonstrate that the domain is inhabited.",
+      "quantifiers": "All five function values and the target share the same positive domain.",
+      "scope_and_credit": "The Garden display and both translations require all six integers to be positive.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Repeated bases still contribute a separate term per index.",
+      "clause": "sum",
+      "conclusion": "The indexed sum gives precisely the five powered bases on the left.",
+      "definitions": "Each exponent is six and the sum is computed over naturals.",
+      "dependencies": "Fin 5 and natural-number finite addition implement the display exactly.",
+      "hypotheses": "Every summand base is positive and bases may repeat across indices.",
+      "nonvacuity": "With all five bases one, the left side evaluates to five.",
+      "quantifiers": "The finite sum ranges over each of the five indices once.",
+      "scope_and_credit": "The five terms are exactly those visible on the left in the Garden formula.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Target one is allowed in the domain and cannot equal the sum of five positive sixth powers.",
+      "clause": "target",
+      "conclusion": "Equality with this single sixth power is the required numerical relation.",
+      "definitions": "The target value is coerced to a natural before raising it to six.",
+      "dependencies": "Natural power and equality express the sixth term of the display.",
+      "hypotheses": "The right-hand base is positive and has no stated upper bound.",
+      "nonvacuity": "The all-ones assignment compares five on the left with one on the right.",
+      "quantifiers": "The positive existential target is independent of the five summand bases.",
+      "scope_and_credit": "The original right-hand side contains one sixth power with no extra condition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8a4f1c0b93b7b8e8751681d7831a00c408fa5c0ce7b3811ff69d68585124e8a1",
+  "repository": "lean4human/L4H-20261227-185726-5776-FivePositiveSixthPowersSumToASixthPower",
+  "reviewer_operation": "site-review-HUljVD6wAVDE4HSC9W7I4zjABxcsXAjQ8b_sNEPA8xw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The display and its existence-or-nonexistence alternative give the entire standalone source question. Positivity, five exact summands, sixth powers and equality match in both translations and in the elaborated proposition. The background is accounted for separately, with a reader-level bibliography finding. The six-term identity and the finite search do not supply either decision for the displayed unrestricted equation.",
+  "source_digest": "6cf049aa6050ae953786c107cad6533a9a39449ae94d4ac14214b5409f37e534",
+  "target_id": "proposition"
+}
