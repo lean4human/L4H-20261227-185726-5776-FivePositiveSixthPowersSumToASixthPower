@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Find six positive integers",
+      "id": "existence",
+      "lean_fragment": "∃ (x : Fin 5 → ℕ+) (y : ℕ+)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "positive integers",
+      "id": "positive",
+      "lean_fragment": "(x : Fin 5 → ℕ+) (y : ℕ+)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x_1^6 + x_2^6 + x_3^6 + x_4^6 + x_5^6",
+      "id": "sum",
+      "lean_fragment": "∑ i : Fin 5, (x i : ℕ) ^ 6",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "= x_6^6",
+      "id": "target",
+      "lean_fragment": "= (y : ℕ) ^ 6",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-7e105c22e7fc0fc03d0c5233d0049c96af1b0532",
+  "reading": {
+    "en": {
+      "contribution": "A positive answer would yield a counterexample at exponent six. A negative answer would rule out exactly the five-summand case.",
+      "credit": "Open Problem Garden attributes the general conjecture to Leonhard Euler. In the 2007 post maxal asks about five sixth powers. John Pearson found an identity with six summands. David Curran reports a search with five summands up to a finite bound on the right-hand base.",
+      "motivation": "At exponent six, can the number of positive summands fall below the exponent by one?",
+      "statement": "Do there exist positive integers $x_1,x_2,x_3,x_4,x_5,x_6$ such that $x_1^6+x_2^6+x_3^6+x_4^6+x_5^6=x_6^6$?",
+      "title": "Can five positive sixth powers sum to a sixth power?"
+    },
+    "zh": {
+      "contribution": "肯定答案会给出指数为六的反例。否定答案将排除恰好五个加数的情形。",
+      "credit": "Open Problem Garden 将一般幂和猜想归于 Leonhard Euler。maxal 在 2007 年的原帖中问五个六次幂相加的情形。John Pearson 找到的恒等式有六个加数。David Curran 报告了五个加数的搜索结果，搜索对等式右边的底数设了上界。",
+      "motivation": "当指数为六时，加数个数能否比指数少一个？",
+      "statement": "是否存在正整数 $x_1,x_2,x_3,x_4,x_5,x_6$，使得 $x_1^6+x_2^6+x_3^6+x_4^6+x_5^6=x_6^6$？",
+      "title": "五个正整数的六次幂之和能否也是六次幂？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-185726-5776-FivePositiveSixthPowersSumToASixthPower",
+  "review_scope": {
+    "boundary_cases": "Every base must be positive. Zero would allow a solution with fewer summands. One is allowed.",
+    "correspondence": {
+      "conclusion": "Do there exist positive integers $x_1,x_2,x_3,x_4,x_5,x_6$ such that $x_1^6+x_2^6+x_3^6+x_4^6+x_5^6=x_6^6$?",
+      "correspondence": "Fin 5 has exactly five indices. A function can repeat a value at different indices. Both the values and y belong to the positive naturals, excluding zero. The coercions to natural numbers preserve their values, so the finite sum and the final power express the displayed equality. Negating the existential expresses impossibility.",
+      "definitions": "The function x lists the five summand bases in order, with index zero for the first. The base y is the sixth integer.",
+      "hypotheses": "There are exactly five summands. Repetitions are allowed. No upper bound, coprimality or ordering condition is imposed.",
+      "reviewer": "site-review-HUljVD6wAVDE4HSC9W7I4zjABxcsXAjQ8b_sNEPA8xw",
+      "scope": "The equality with five positive summands is the whole displayed problem. An existence proof or a refutation settles the alternatives. The last sentence reports the author's knowledge about exponent six without posing another equation.",
+      "source_statement": "Do there exist positive integers $x_1,x_2,x_3,x_4,x_5,x_6$ such that $x_1^6+x_2^6+x_3^6+x_4^6+x_5^6=x_6^6$?"
+    },
+    "dependencies": "Positive naturals, coercion to naturals, the five-element index type, finite sums and natural powers.",
+    "domains": "All six-tuples of positive integers, with possible repetitions.",
+    "nonvacuity": "The all-ones tuple satisfies every domain constraint. It fails the equality, which compares five with one.",
+    "preparer": "site-publication-7e105c22e7fc0fc03d0c5233d0049c96af1b0532",
+    "reviewer": "site-review-HUljVD6wAVDE4HSC9W7I4zjABxcsXAjQ8b_sNEPA8xw",
+    "source_sha256": "6cf049aa6050ae953786c107cad6533a9a39449ae94d4ac14214b5409f37e534",
+    "target_digest": "b3e5615c435486fd53bc1aaca9eec960c13d2116e7988803142c630e46f5fc53"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Leonhard Euler"
+    ],
+    "locator": "Open Problem Garden 508, Problem, displayed equation and alternative of nonexistence",
+    "path": "README.md",
+    "prior_credit": "Open Problem Garden attributes the general conjecture to Leonhard Euler. In the 2007 post maxal asks about five sixth powers. John Pearson found an identity with six summands. David Curran reports a search with five summands up to a finite bound on the right-hand base.",
+    "revision": "7e105c22e7fc0fc03d0c5233d0049c96af1b0532",
+    "sha256": "6cf049aa6050ae953786c107cad6533a9a39449ae94d4ac14214b5409f37e534"
+  },
+  "source_digest": "6cf049aa6050ae953786c107cad6533a9a39449ae94d4ac14214b5409f37e534",
+  "sources": {
+    "README.md": {
+      "sha256": "6cf049aa6050ae953786c107cad6533a9a39449ae94d4ac14214b5409f37e534"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.PNat.Basic\nimport Mathlib.Data.Fintype.Fin\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\n\ndef wishpool_target_prop : Prop :=\n  ∃ (x : Fin 5 → ℕ+) (y : ℕ+), (∑ i : Fin 5, (x i : ℕ) ^ 6) = (y : ℕ) ^ 6\n",
+    "state": "preparing",
+    "target_digest": "b3e5615c435486fd53bc1aaca9eec960c13d2116e7988803142c630e46f5fc53"
+  },
+  "target_id": "proposition"
+}
